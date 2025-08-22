@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TABLAS</title>
+</head>
+
+<body>
+    <h1>ejemplos de tablas</h1>
+    <!--
+    proposito ara utilizar tablas:
+    - organizar sistemas de numeracion
+    -organizacion de pocisiones
+    -organizacion de calificacion
+    -playlist
+    -clasificacion general de elementos: colores
+    -horarios
+    -estudios medicos (analisis)
+    --->
+
+    <table>
+        <tr><!--es una fila , table row-->
+            <th>nombre</th>
+            <th>apellido</th>
+            <th>edad</th>
+        </tr>
+        <tr>
+            <td>jp</td>
+            <td>herrera</td>
+            <td>26</td>
+        </tr>
+        <tr>
+            <td>eva</td>
+            <td>garcia</td>
+            <td>13</td>
+        </tr>
+    </table>
+
+    <!--armar una tabla de productos y precios ,total 2 productos-->
+
+    <table>
+        <tr>
+            <th>productos</th>
+            <th>precios</th>
+        </tr>
+        <tr>
+            <td>gaseosa</td>
+            <td>$2000</td>
+        </tr>
+        <tr>
+            <td>papitas</td>
+            <td>$1000</td>
+        </tr>
+    </table>
+
+    <h2>expandir celdas</h2>
+    <h3>atributo colspan</h3>
+
+    <table>
+        <tr>
+            <th colspan="2">tipos de computadoras</th>
+        </tr>
+        <tr>
+            <td>laptops</td>
+            <td>desktops</td>
+        </tr>
+    </table>
+
+    <h3>atributo rowspan</h3>
+    <table>
+        <tr>
+            <th rowspan="2">tipos de computadoras</th>
+            <td>laptops</td>
+        </tr>
+        <tr>
+            <td>desktops</td>
+        </tr>
+    </table>
+
+    <table>
+        <tr>
+            <th colspan="2">super computadoras</th>
+        </tr>
+        <tr>
+            <td>laptops</td>
+            <td>desktops</td>
+        </tr>
+    </table>
+
+    <table>
+        <tr>
+            <th rowspan="2">super computadoras</th>
+            <td>laptops</td>
+        </tr>
+        <tr>
+            <td>desktops</td>
+        </tr>
+    </table>
+
+    <!--cual es la estiqueta principal utilizada para crear una tabla en html?
+    la etiqueta es table 
+    q etiqueta se utiliza para definir ua fila en una tabla?
+    la etiqueta se utuliza es la td 
+    cual es la etiqueta utilizada para crear una celda de encabezado en una tabla ?
+    la etiqueta es th
+    cual es la etiqueta utilizada para  crear una celda de datos en una tabla?
+    la etiqueta es td
+    que atributo se utiliza para especificar cuantas columnas debe acabar ua celda?
+    el atributo que se utiliza es colspan
+    que atributo se utiliza para especificar cuantas filas debe acabar en ua celda?
+    el atributo es rowspan 
+    si nesecitamos crear una tabla cn 10 filas que etiqueta y cuantas veces se debe utilizar para definir lass filas
+    se utiliza la etiqueta <table> para definir la tabla en sí. Dentro de la tabla, se utiliza la etiqueta <tr> para definir cada fila. Por lo tanto, para crear 10 filas, 
+    se debe utilizar la etiqueta <tr> 10 veces, una para cada fila de la tabla-->
+
+</body>
+
+</html>
